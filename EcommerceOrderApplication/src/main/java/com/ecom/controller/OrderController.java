@@ -43,6 +43,6 @@ public class OrderController {
 	public String trackOrder(@RequestParam("orderId") String orderId, Model model) {
 		OrderResponse response = orderService.getOrderStatus(orderId);
 		model.addAttribute("order", response);
-		return "track-order";
+		return "order-details";
 	}
 }

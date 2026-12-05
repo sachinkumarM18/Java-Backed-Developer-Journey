@@ -20,10 +20,10 @@ public class OrderService {
 	// PLACE ORDER
 	public OrderResponse doOrder(OrderRequest request) {
 
-		// Step 1: Create Entity object
+		//  Entity object
 		OrderEntity orderEntity = new OrderEntity();
 
-		// Step 2: Generate unique Order ID
+		// Generate unique Order ID
 		orderEntity.setOrderId("ORD" + UUID.randomUUID().toString().substring(0, 8).toUpperCase());
 
 		// Step 3: Copy request data into Entity
